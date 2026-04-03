@@ -1,0 +1,24 @@
+# Environment 
+.env 
+ 
+# Python 
+__pycache__/ 
+*.py[cod] 
+ 
+# Virtual environments 
+venv/ 
+env/ 
+.venv/ 
+ 
+# IDE 
+.idea/ 
+.vscode/ 
+ 
+# Export output 
+export/ 
+ 
+# Logs 
+*.log 
+ 
+# Cache 
+.cache.json 

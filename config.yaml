@@ -1,0 +1,18 @@
+# VK Dialog Exporter Configuration
+# Токен и Peer ID теперь в .env файле!
+
+export:
+  out_dir: "export"
+  attachments_dir: "attachments"
+  txt_prefix: "dialog"
+
+limits:
+  telegram_txt_chars: 3800
+
+format:
+  datetime: "%Y-%m-%d %H:%M:%S"
+  filename_mask: "%Y-%m-%d-%H%M%S"
+
+options:
+  save_attachments: true
+  generate_txt: true
